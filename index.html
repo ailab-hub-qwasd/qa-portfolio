@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="ja">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>とき｜CS経験を活かすQAのポートフォリオ</title
+  ><link rel="stylesheet" href="style.css" />
+  <body>
+    <main id="top">
+      <header class="site-header">
+        <a class="site-name" href="#top"><b>とき</b><span>PORTFOLIO</span></a>
+      </header>
+      <section class="intro">
+        <p class="eyebrow">PROFILE</p>
+        <h1>CS経験を活かすQA</h1>
+        <div class="intro-text">
+          <p>
+            カスタマーサポート（toC・toB）を約6年経験し、現在はフリーランスでQA業務に専念しています。
+          </p>
+          <p>
+            アプリのリリース前には、AIを活用したテスト要件の作成、定期検証、不具合のエスカレーションを担当してきました。
+          </p>
+          <p>
+            問い合わせ対応で得た『ユーザーが実際につまずく箇所』の知見を、テスト観点に活かしています。
+          </p>
+          <p>
+            Claude
+            Codeを活用してFAQ・ヘルプ記事約300件のチェックを自動化し、<strong>約50件の不備を検出</strong>しました。
+          </p>
+        </div>
+      </section>
+      <section class="works case-study">
+        <div class="works-heading"><h2>業務での自動化実績</h2></div>
+        <div class="work">
+          <div class="work-content">
+            <p class="work-meta">toCプラットフォーム</p>
+            <h3>FAQ・ヘルプ記事の品質チェック自動化</h3>
+            <p class="result">
+              全件の目視確認から、指摘のあったページだけを確認する運用へ
+            </p>
+            <dl class="facts">
+              <dt>課題</dt>
+              <dd>
+                約300件の記事を一つずつ読み、リンク切れや誤記載、更新漏れを探していました。
+              </dd>
+              <dt>定期チェック</dt>
+              <dd>
+                Claude
+                Codeを活用し、リンク切れや誤記載のあるページを抽出するツールを自作しました。週1回を基本に、リリース時にも実行しています。
+              </dd>
+              <dt>リリース後</dt>
+              <dd>
+                新機能が加わったときは、AIで全記事の記載と最新の仕様を照らし合わせます。指摘のあったページを目視で確認し、修正が必要な記事だけを更新します。
+              </dd>
+              <dt>結果</dt>
+              <dd>
+                これまでに約50件の不備を検出しました。指摘のあったページは目視で確認し、修正は人が行います。自動で書き換えることはしていません。
+              </dd>
+            </dl>
+          </div>
+        </div>
+      </section>
+      <section class="works skills">
+        <div class="works-heading"><h2>スキル</h2></div>
+        <dl class="facts">
+          <dt>QA</dt>
+          <dd>
+            AIを活用したテスト要件の作成、定期検証、バグレポートの作成とエスカレーション（TestFlight、GitHub）
+          </dd>
+          <dt>自動化・AI</dt>
+          <dd>
+            Claude
+            Codeを活用した記事チェックツールの開発・運用、Codexの利用、ローカルLLM環境の構築
+          </dd>
+          <dt>データ</dt>
+          <dd>SQL（MySQL）によるデータ抽出</dd>
+          <dt>CSツール</dt>
+          <dd>Zendesk、HubSpot、Slack、Notion</dd>
+        </dl>
+      </section>
+      <section class="works" id="works">
+        <div class="works-heading">
+          <h2>個人開発の制作物</h2>
+          <span>4件</span>
+        </div>
+        <div class="works-grid">
+          <article class="work">
+            <div class="work-image">
+              <div
+                class="clip-factory-visual"
+                role="img"
+                aria-label="Clip Factoryの、動画検索から字幕修正・投稿素材準備までを行う管理画面"
+              >
+                <span>CLIP FACTORY</span><strong>検索 → 候補作成 → 選定</strong
+                ><small>字幕修正 / フック / 投稿素材</small>
+              </div>
+            </div>
+            <div class="work-content">
+              <p class="work-meta"><b>01</b>ローカルツール</p>
+              <h3>Clip Factory</h3>
+              <p class="result">自動テスト301件すべて成功</p>
+              <p class="work-summary">
+                配信アーカイブから動画を切り抜き、字幕を整えるWindows用ツールです。候補の選定と公開は人が行います。
+              </p>
+              <h4 class="stack">使用技術</h4>
+              <ul class="tags" aria-label="Clip Factoryの使用技術">
+                <li>Python</li>
+                <li>faster-whisper</li>
+                <li>ffmpeg</li>
+                <li>yt-dlp</li>
+                <li>OBS</li>
+                <li>unittest</li>
+              </ul>
+              <div class="work-bottom"><p>ローカル環境で使用中</p></div>
+              <details class="work-details">
+                <summary>
+                  制作物の詳細を見る<span aria-hidden="true">＋</span>
+                </summary>
+                <div>
+                  <section>
+                    <h4>テスト範囲</h4>
+                    <p>
+                      候補選び・字幕・投稿素材95件、管理画面62件、動画取得24件、OBS録画12件、公開字幕からの録画候補6件などを確認しました。
+                    </p>
+                  </section>
+                  <section>
+                    <h4>実データの保護</h4>
+                    <p>
+                      作業中の動画や設定を上書きしないよう、テストは専用の一時フォルダで実行しました。
+                    </p>
+                  </section>
+                  <section>
+                    <h4>候補の判定</h4>
+                    <p>
+                      一瞬の物音やBGMだけで候補が上位に来ないよう、話している時間の割合や発話のまとまりも評価します。
+                    </p>
+                  </section>
+                </div>
+              </details>
+            </div>
+          </article>
+          <article class="work">
+            <div class="work-image">
+              <div class="local-llm-visual" aria-hidden="true">
+                <span>WEB APP</span><strong>JobFit</strong>
+              </div>
+            </div>
+            <div class="work-content">
+              <p class="work-meta"><b>02</b>Webアプリ</p>
+              <h3>JobFit</h3>
+              <p class="result">9分類・25項目の動作確認</p>
+              <p class="work-summary">
+                求人の比較から応募状況の管理までをまとめた個人用Webアプリです。外部サービスを設定していない状態も確認しました。
+              </p>
+              <h4 class="stack">使用技術</h4>
+              <ul class="tags" aria-label="JobFitの使用技術">
+                <li>Next.js</li>
+                <li>TypeScript</li>
+                <li>React</li>
+                <li>Tailwind CSS</li>
+                <li>SQLite</li>
+                <li>Gemini API</li>
+                <li>SerpApi</li>
+              </ul>
+              <div class="work-bottom"><p>ローカル環境で使用中</p></div>
+              <details class="work-details">
+                <summary>
+                  制作物の詳細を見る<span aria-hidden="true">＋</span>
+                </summary>
+                <div>
+                  <section>
+                    <h4>テスト範囲</h4>
+                    <p>
+                      入力エラー、保存形式、AIによる適合度の評価結果、外部サービス未設定時の処理を確認しました。
+                    </p>
+                  </section>
+                  <section>
+                    <h4>主な機能</h4>
+                    <p>
+                      求人の検索・手動登録、適合度の分析、応募状況の管理、CSV・JSON出力に対応しています。
+                    </p>
+                  </section>
+                </div>
+              </details>
+            </div>
+          </article>
+          <article class="work">
+            <div class="work-image">
+              <div class="local-llm-visual" aria-hidden="true">
+                <span>WEB APP</span><strong>MonBoard</strong>
+              </div>
+            </div>
+            <div class="work-content">
+              <p class="work-meta"><b>03</b>Webアプリ</p>
+              <h3>MonBoard</h3>
+              <p class="result">カテゴリ別23ケースで確認</p>
+              <p class="work-summary">
+                ポケモンの検索やダメージ計算、パーティ管理ができるWebアプリです。空入力や検索結果が0件の場合も確認しました。
+              </p>
+              <h4 class="stack">使用技術</h4>
+              <ul class="tags" aria-label="MonBoardの使用技術">
+                <li>React</li>
+                <li>TypeScript</li>
+                <li>Tailwind CSS</li>
+                <li>Vite</li>
+                <li>Vercel</li>
+              </ul>
+              <div class="work-bottom"><p>公開準備中</p></div>
+              <details class="work-details">
+                <summary>
+                  制作物の詳細を見る<span aria-hidden="true">＋</span>
+                </summary>
+                <div>
+                  <section>
+                    <h4>保存と再読み込み</h4>
+                    <p>
+                      パーティの作成・複製・保存に加え、端末内に保存したデータの読み込みを確認しました。
+                    </p>
+                  </section>
+                  <section>
+                    <h4>計算と表示</h4>
+                    <p>
+                      種族値・素早さの早見表、ダメージ計算、スマートフォンでの表示を確認しました。
+                    </p>
+                  </section>
+                </div>
+              </details>
+            </div>
+          </article>
+          <article class="work">
+            <div class="work-image">
+              <div
+                class="local-llm-visual"
+                role="img"
+                aria-label="OllamaとGemma 4を中心に、画像・音声・動画生成へつなぐローカルLLM環境の構成"
+              >
+                <span>LOCAL LLM</span><strong>Ollama + Gemma 4</strong
+                ><small>画像生成 / 音声合成 / 動画作成</small>
+              </div>
+            </div>
+            <div class="work-content">
+              <p class="work-meta"><b>04</b>ローカルLLM環境</p>
+              <h3>ローカルLLM環境</h3>
+              <p class="result">自動テスト21件</p>
+              <p class="work-summary">
+                ローカルPCで文章から画像や動画を生成する環境です。OllamaやComfyUIが未導入・停止中の場合に原因を画面に表示します。
+              </p>
+              <h4 class="stack">使用技術</h4>
+              <ul class="tags" aria-label="ローカルLLM環境の使用技術">
+                <li>Ollama</li>
+                <li>Gemma 4</li>
+                <li>ComfyUI</li>
+                <li>SD-XL</li>
+                <li>VOICEVOX</li>
+                <li>ffmpeg</li>
+              </ul>
+              <div class="work-bottom"><p>ローカル環境で使用中</p></div>
+              <details class="work-details">
+                <summary>
+                  制作物の詳細を見る<span aria-hidden="true">＋</span>
+                </summary>
+                <div>
+                  <section>
+                    <h4>テスト範囲</h4>
+                    <p>
+                      モデルの出力から不要な囲みを除く処理、画像生成用の入力文への変換、画風や画像サイズの指定、生成番号を確認しました。
+                    </p>
+                  </section>
+                  <section>
+                    <h4>処理の流れ</h4>
+                    <p>
+                      Gemma
+                      4で日本語の指示を英語に変換し、ComfyUIで画像を生成。VOICEVOXの音声や字幕と合わせ、ffmpegで動画にします。
+                    </p>
+                  </section>
+                </div>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+      <footer>
+        <p>ときのポートフォリオ</p>
+        <a href="https://github.com/ailab-hub-qwasd/qa-portfolio">GitHub</a
+        ><a href="#top">ページの上へ ↑</a>
+      </footer>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "qa-portfolio",
+  "private": true,
+  "scripts": {
+    "test": "node --test portfolio.test.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1"
+  }
+}
